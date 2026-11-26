@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "My Clock",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Clock",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "id": "clock",
+  "description": "A simple digital clock app My Clock"
+}
